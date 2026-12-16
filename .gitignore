@@ -1,0 +1,7 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xls
